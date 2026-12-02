@@ -25,9 +25,9 @@ const photos = Object.entries(files)
   })
   .sort((a, b) => a.filename.localeCompare(b.filename));
 
-// La maquette montre six cadres ; on complète la grille tant que les
-// photographies réelles n'ont pas été fournies.
-const placeholders = Math.max(0, 6 - photos.length);
+// La maquette montre treize cadres au total ; on complète la grille tant que
+// toutes les photographies réelles n'ont pas été fournies.
+const placeholders = Math.max(0, 13 - photos.length);
 ---
 
 <div class="view">
