@@ -1,7 +1,7 @@
 ---
 import PageHeader from "../PageHeader.astro";
 import Frame from "../Frame.astro";
-import { t, type Lang } from "../../i18n";
+import { path, t, type Lang } from "../../i18n";
 
 interface Props {
   lang: Lang;
@@ -13,6 +13,8 @@ const d = t(lang).biography;
 <div class="view">
   <PageHeader eyebrow={d.eyebrow} title={d.title} titleWidth="16ch" />
 
+  <p class="mt-6 mb-0 font-serif text-[19px] text-ochre">{d.dates}</p>
+
   <div
     class="mt-12 grid items-start gap-[clamp(36px,5vw,72px)]"
     style="grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));"
@@ -20,6 +22,10 @@ const d = t(lang).biography;
     <div class="reveal" style="max-width: 62ch;">
       <p class="lede text-[21px]">{d.lede}</p>
       {d.body.map((paragraph) => <p class="mt-6 text-muted">{paragraph}</p>)}
+
+      <a href={path(lang, "career")} class="link-underline no-underline">
+        {d.careerLink}
+      </a>
 
       <p class="pending mt-8">{d.pending}</p>
     </div>

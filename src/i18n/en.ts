@@ -27,12 +27,12 @@ export const en: Dictionary = {
     aria: "Lire cette page en français",
   },
   home: {
-    eyebrow: "In memoriam",
+    eyebrow: "In memoriam · 1954 – 2026",
     title: "Professor Aurore Sara Ngo Balepa",
     lede:
       "Geographer and researcher at the Department of Geography, University of " +
-      "Douala. Head of the Geography Department, later Vice-Dean of the Faculty " +
-      "of Arts and Humanities.",
+      "Douala. Head of Department from 2005 to 2020, Vice-Dean of the Faculty " +
+      "of Arts and Humanities from 2005 to 2013.",
     ctaPrimary: "Explore her career",
     ctaSecondary: "Leave a message",
     portraitCaption: "Portrait — caption and date to be confirmed",
@@ -60,17 +60,27 @@ export const en: Dictionary = {
   biography: {
     eyebrow: "Biography · Biographie",
     title: "A life in geography",
+    dates: "18 June 1954, Ilanga-Eséka – 19 April 2026, Douala",
     lede:
-      "Professor Aurore Sara Ngo Balepa taught and researched at the Department " +
-      "of Geography of the University of Douala.",
+      "Professor Aurore Sara Sophie Ngo Balepa taught and researched at the " +
+      "Department of Geography of the University of Douala.",
     body: [
-      "She served there as Head of the Geography Department, and later as " +
-        "Vice-Dean of the Faculty of Arts and Humanities (FLSH) at the " +
-        "University of Douala.",
+      "Born in Ilanga-Eséka, in the Centre Region of Cameroon, she attended the " +
+        "Collège évangélique de Libamba and then the girls' lycée in New Bell, " +
+        "Douala, where she obtained her baccalauréat in 1973.",
+      "After a first year of history and geography at the University of Yaoundé, " +
+        "she continued her studies in France: a first degree in Rennes in 1977, " +
+        "then a master's degree, a DEA and a doctorate at the Université de " +
+        "Lyon 2, completed in geography and planning in 1984. She obtained her " +
+        "accreditation to supervise research (HDR) in Bordeaux in 2013.",
+      "Head of the Teaching Office at the University of Yaoundé I from 1995 to " +
+        "2005, she then served at the University of Douala, as Vice-Dean " +
+        "of the Faculty of Arts and Humanities (FLSH) until 2013 and Head of the " +
+        "Department of Geography until 2020.",
       "Her research addressed geography, industrialisation and development.",
     ],
-    pending:
-      "To be completed: dates of birth and death, education, distinctions, and a family text.",
+    careerLink: "View the full timeline",
+    pending: "To be completed: distinctions and a family text.",
     caption: "Caption to be confirmed",
   },
   research: {
@@ -90,8 +100,16 @@ export const en: Dictionary = {
   career: {
     eyebrow: "Career · Carrière",
     title: "Timeline",
+    intro:
+      "From Ilanga to Lyon, from Yaoundé to Douala: her university " +
+      "responsibilities, her studies and her further training.",
+    sections: {
+      responsibilities: "University responsibilities",
+      education: "Education",
+      training: "Further training",
+    },
     pending:
-      "Further dates and stages to be completed (education, scientific responsibilities).",
+      "To be completed: teaching posts and academic ranks, scientific responsibilities, distinctions.",
   },
   gallery: {
     eyebrow: "Gallery · Galerie",

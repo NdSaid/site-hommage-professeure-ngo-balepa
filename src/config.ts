@@ -8,8 +8,8 @@ export const site = {
   /**
    * Empêche l'indexation par les moteurs de recherche.
    * Laisser à `true` tant que la page Travaux affiche
-   * « Titre de la publication » et la carrière « Année » : le nom de la
-   * Professeure ne doit pas être indexé attaché à un brouillon.
+   * « Titre de la publication » : le nom de la Professeure ne doit pas être
+   * indexé attaché à un brouillon.
    * Passer à `false` le jour de la mise en ligne réelle.
    */
   draft: true,

@@ -28,12 +28,12 @@ export const fr: Dictionary = {
     aria: "Read this page in English",
   },
   home: {
-    eyebrow: "In memoriam",
+    eyebrow: "In memoriam · 1954 – 2026",
     title: "Professeure Aurore Sara Ngo Balepa",
     lede:
       "Géographe, enseignante-chercheure au Département de Géographie de " +
-      "l'Université de Douala. Cheffe de département, puis Vice-Doyenne de la " +
-      "Faculté des Lettres et Sciences Humaines.",
+      "l'Université de Douala. Cheffe de département de 2005 à 2020, Vice-Doyenne " +
+      "de la Faculté des Lettres et Sciences Humaines de 2005 à 2013.",
     ctaPrimary: "Découvrir son parcours",
     ctaSecondary: "Laisser un message",
     portraitCaption: "Portrait — légende et date à préciser",
@@ -62,18 +62,28 @@ export const fr: Dictionary = {
   biography: {
     eyebrow: "Biographie · Biography",
     title: "Une vie de géographe",
+    dates: "18 juin 1954, Ilanga-Eséka – 19 avril 2026, Douala",
     lede:
-      "La Professeure Aurore Sara Ngo Balepa a exercé comme enseignante-chercheure " +
-      "au Département de Géographie de l'Université de Douala.",
+      "La Professeure Aurore Sara Sophie Ngo Balepa a exercé comme " +
+      "enseignante-chercheure au Département de Géographie de l'Université de Douala.",
     body: [
-      "Elle y a occupé le poste de cheffe de département de géographie, avant " +
-        "d'être Vice-Doyenne à la Faculté des Lettres et Sciences Humaines (FLSH) " +
-        "de l'Université de Douala.",
+      "Née à Ilanga-Eséka, dans la région du Centre, elle fait ses études " +
+        "secondaires au Collège évangélique de Libamba, puis au Lycée des jeunes " +
+        "filles de Douala New-Bell, où elle obtient le baccalauréat en 1973.",
+      "Après une première année d'histoire et géographie à l'Université de " +
+        "Yaoundé, elle poursuit sa formation en France : licence à Rennes en " +
+        "1977, puis maîtrise, DEA et doctorat de 3ᵉ cycle à l'Université de " +
+        "Lyon 2, où elle devient docteure en géographie et aménagement en 1984. " +
+        "Elle obtient l'habilitation à diriger des recherches à Bordeaux en 2013.",
+      "Cheffe de service des enseignements à l'Université de Yaoundé I de 1995 à " +
+        "2005, elle exerce ensuite à l'Université de Douala. Elle y est " +
+        "Vice-Doyenne de la Faculté des Lettres et Sciences Humaines (FLSH) " +
+        "jusqu'en 2013 et cheffe du Département de Géographie jusqu'en 2020.",
       "Ses travaux de recherche portaient notamment sur la géographie, " +
         "l'industrialisation et le développement.",
     ],
-    pending:
-      "À compléter : dates de naissance et de décès, formation, distinctions, texte familial.",
+    careerLink: "Voir la chronologie complète",
+    pending: "À compléter : distinctions, texte familial.",
     caption: "Légende à préciser",
   },
   research: {
@@ -93,8 +103,16 @@ export const fr: Dictionary = {
   career: {
     eyebrow: "Carrière · Career",
     title: "Chronologie",
+    intro:
+      "D'Ilanga à Lyon, de Yaoundé à Douala : ses responsabilités " +
+      "universitaires, ses études et ses formations.",
+    sections: {
+      responsibilities: "Responsabilités universitaires",
+      education: "Parcours scolaire et académique",
+      training: "Formations complémentaires",
+    },
     pending:
-      "Dates et étapes supplémentaires à compléter (formation, responsabilités scientifiques).",
+      "À compléter : enseignement et grades universitaires, responsabilités scientifiques, distinctions.",
   },
   gallery: {
     eyebrow: "Galerie · Gallery",

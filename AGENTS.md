@@ -50,7 +50,8 @@ d'espacement et états d'interaction y sont donnés comme définitifs.
   (interface partagée), `fr.ts`, `en.ts`.
 - `src/components/views/` — une vue par écran, paramétrée par `lang`. Les
   fichiers de `src/pages/` ne sont que des enveloppes : 6 vues × 2 langues.
-- `src/data/carriere.ts` — chronologie (les « Année » sont des emplacements).
+- `src/data/carriere.ts` — responsabilités, études et formations, datées
+  d'après le livret de la famille.
 - `src/data/captions.json` — légendes de galerie, indexées par nom de fichier.
 - `src/content/travaux/` — une fiche par publication. Schéma dans
   `src/content.config.ts`.
@@ -88,9 +89,9 @@ remplacer ce circuit par une publication automatique.
 ## Contenus en attente
 
 Les blocs marqués `.pending` (« À compléter ») attendent des données réelles de
-la famille : dates de naissance et de décès, formation, distinctions,
-bibliographie exacte, années de carrière, photographies. Les laisser visibles
-tant qu'ils ne sont pas renseignés — ils servent de liste de tâches.
+la famille : distinctions, grades universitaires, bibliographie exacte,
+photographies. Les laisser visibles tant qu'ils ne sont pas renseignés — ils
+servent de liste de tâches.
 
 ## Mouvement
 

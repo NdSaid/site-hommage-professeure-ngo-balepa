@@ -2,8 +2,8 @@
 
 Site mémoriel bilingue (français principal, anglais secondaire) rendant hommage
 à la Professeure Aurore Sara Ngo Balepa, enseignante-chercheure au Département
-de Géographie de l'Université de Douala, cheffe de département puis Vice-Doyenne
-de la Faculté des Lettres et Sciences Humaines (FLSH).
+de Géographie de l'Université de Douala, cheffe de département (2005-2020) et
+Vice-Doyenne de la Faculté des Lettres et Sciences Humaines (2005-2013).
 
 Six vues : Accueil, Biographie, Travaux, Carrière, Galerie, Livre d'or —
 en français (`/travaux/`) et en anglais (`/en/research/`), avec un sélecteur
@@ -32,9 +32,8 @@ npm run dev      # http://localhost:4321
 
 Le handoff signale explicitement les contenus en attente de la famille :
 
-- **Dates de naissance et de décès** → `src/pages/biographie.astro`
-- **Formation et distinctions** → `src/pages/biographie.astro`, `src/data/carriere.ts`
-- **Années de carrière** (« Année » est un emplacement) → `src/data/carriere.ts`
+- **Distinctions, texte familial** → `src/i18n/fr.ts` et `src/i18n/en.ts`
+- **Grades universitaires, responsabilités scientifiques** → `src/data/carriere.ts`
 - **Bibliographie exacte** → `src/content/travaux/`
 - **Photographies** — onze emplacements, voir ci-dessous
 - **Données et cartes de recherche** → `src/assets/photos/cartes.jpg`
@@ -58,7 +57,7 @@ url: "https://…"
 Résumé en deux ou trois lignes.
 ```
 
-**Carrière** → `src/data/carriere.ts`, une entrée par étape.
+**Carrière** → `src/data/carriere.ts`, une entrée par étape, en trois sections.
 
 **Photographies** — déposer les fichiers dans `src/assets/photos/`, nommés
 exactement ainsi (`.jpg`, `.png` ou `.webp`) :

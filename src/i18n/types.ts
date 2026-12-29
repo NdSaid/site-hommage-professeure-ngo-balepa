@@ -1,3 +1,5 @@
+import type { SectionCarriere } from "../data/carriere";
+
 /**
  * Forme commune aux deux dictionnaires. TypeScript signale toute clé
  * ajoutée d'un côté et oubliée de l'autre — c'est le garde-fou contre
@@ -32,8 +34,10 @@ export interface Dictionary {
   biography: {
     eyebrow: string;
     title: string;
+    dates: string;
     lede: string;
     body: string[];
+    careerLink: string;
     pending: string;
     caption: string;
   };
@@ -47,7 +51,13 @@ export interface Dictionary {
     mapsCaption: string;
     empty: string;
   };
-  career: { eyebrow: string; title: string; pending: string };
+  career: {
+    eyebrow: string;
+    title: string;
+    intro: string;
+    sections: Record<SectionCarriere, string>;
+    pending: string;
+  };
   gallery: {
     eyebrow: string;
     title: string;

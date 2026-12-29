@@ -1,6 +1,6 @@
 ---
 import PageHeader from "../PageHeader.astro";
-import { etapes } from "../../data/carriere";
+import { parcours } from "../../data/carriere";
 import { t, type Lang } from "../../i18n";
 
 interface Props {
@@ -8,31 +8,51 @@ interface Props {
 }
 const { lang } = Astro.props;
 const d = t(lang).career;
+
+/** Une période ne se coupe qu'après son tiret : « Mars 1995 – / nov. 2005 ». */
+const periode = (date: string) =>
+  date.includes("–") ? date.replace(/(?<!–) /g, "\u00a0") : date;
 ---
 
 <div class="view">
   <PageHeader eyebrow={d.eyebrow} title={d.title} />
 
-  <ol class="mt-12 list-none p-0" style="max-width: 840px;" data-stagger>
-    {
-      etapes.map((etape) => (
-        <li
-          class="timeline-row reveal grid gap-[clamp(16px,3vw,36px)] border-t border-line px-2 py-[26px]"
-          style="grid-template-columns: minmax(78px, 140px) 1fr;"
-        >
-          <p class="m-0 font-serif text-[19px] text-ochre">
-            {etape.annee[lang]}
-          </p>
-          <div>
-            <h2 class="font-serif text-[20px]">{etape.poste[lang]}</h2>
-            <p class="mt-1.5 mb-0 text-[15px] text-muted">
-              {etape.precision[lang]}
-            </p>
-          </div>
-        </li>
-      ))
-    }
-  </ol>
+  <p class="lede mt-6 mb-0 text-[21px]" style="max-width: 54ch;">{d.intro}</p>
+
+  {
+    parcours.map(({ cle, etapes }) => (
+      <section
+        class="mt-[clamp(48px,6vw,72px)]"
+        style="max-width: 840px;"
+        aria-labelledby={cle}
+      >
+        <h2 id={cle} class="h2 reveal">
+          {d.sections[cle]}
+        </h2>
+
+        <ol class="mt-8 mb-0 list-none p-0" data-stagger>
+          {etapes.map((etape) => (
+            <li
+              class="timeline-row reveal grid gap-[clamp(16px,3vw,36px)] border-t border-line px-2 py-[26px]"
+              style="grid-template-columns: clamp(96px, 22vw, 150px) 1fr;"
+            >
+              <p class="m-0 font-serif text-[clamp(16px,2vw,19px)] text-ochre">
+                {periode(etape.date[lang])}
+              </p>
+              <div>
+                <h3 class="font-serif text-[20px]">{etape.titre[lang]}</h3>
+                {etape.precision && (
+                  <p class="mt-1.5 mb-0 text-[15px] text-muted">
+                    {etape.precision[lang]}
+                  </p>
+                )}
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))
+  }
 
   <p class="pending mt-8">{d.pending}</p>
 </div>
