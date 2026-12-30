@@ -7,9 +7,8 @@ export const site = {
 
   /**
    * Empêche l'indexation par les moteurs de recherche.
-   * Laisser à `true` tant que la page Travaux affiche
-   * « Titre de la publication » : le nom de la Professeure ne doit pas être
-   * indexé attaché à un brouillon.
+   * Laisser à `true` tant que la page Travaux est vide et que la
+   * famille n'a pas validé les textes.
    * Passer à `false` le jour de la mise en ligne réelle.
    */
   draft: true,

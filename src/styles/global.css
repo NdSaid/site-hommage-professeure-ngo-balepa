@@ -151,11 +151,10 @@ a:hover {
   text-transform: uppercase;
 }
 
-/* "À compléter" notes awaiting real content from the family. */
+/* Note discrète affichée par une collection encore vide. */
 .pending {
-  font-size: 13px;
+  font-size: 15px;
   color: var(--color-muted);
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 /* Long-form text column. */

@@ -24,12 +24,10 @@ export interface Dictionary {
     lede: string;
     ctaPrimary: string;
     ctaSecondary: string;
-    portraitCaption: string;
     themes: { title: string; text: string }[];
     schoolTitle: string;
     schoolText: string;
     schoolLink: string;
-    schoolCaption: string;
   };
   biography: {
     eyebrow: string;
@@ -38,8 +36,7 @@ export interface Dictionary {
     lede: string;
     body: string[];
     careerLink: string;
-    pending: string;
-    caption: string;
+    photoAlt: string;
   };
   research: {
     eyebrow: string;
@@ -47,8 +44,6 @@ export interface Dictionary {
     intro: string;
     mapsTitle: string;
     mapsText: string;
-    mapsPending: string;
-    mapsCaption: string;
     empty: string;
   };
   career: {
@@ -56,12 +51,11 @@ export interface Dictionary {
     title: string;
     intro: string;
     sections: Record<SectionCarriere, string>;
-    pending: string;
   };
   gallery: {
     eyebrow: string;
     title: string;
-    pending: string;
+    empty: string;
     zoom: string;
     close: string;
   };
@@ -81,8 +75,6 @@ export interface Dictionary {
     error: string;
     disabled: string;
     disabledContact: string;
-    disabledNoContact: string;
-    disabledPending: string;
     empty: string;
     honeypot: string;
   };

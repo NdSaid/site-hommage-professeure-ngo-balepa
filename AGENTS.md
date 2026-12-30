@@ -88,10 +88,15 @@ remplacer ce circuit par une publication automatique.
 
 ## Contenus en attente
 
-Les blocs marqués `.pending` (« À compléter ») attendent des données réelles de
-la famille : distinctions, grades universitaires, bibliographie exacte,
-photographies. Les laisser visibles tant qu'ils ne sont pas renseignés — ils
-servent de liste de tâches.
+Le site public n'affiche **aucune** mention « À compléter », légende « à
+préciser » ni fiche d'exemple : elles ont été retirées à la demande du
+propriétaire du site. Ne pas les réintroduire. Une rubrique sans contenu se
+masque (section « Cartes ») ou affiche une phrase courte destinée aux visiteurs
+(`.pending`), jamais une consigne technique.
+
+Restent attendus de la famille : distinctions, grades universitaires,
+bibliographie exacte, légendes des photographies. La liste est tenue dans le
+README.
 
 ## Mouvement
 
@@ -137,7 +142,7 @@ jour dans `astro.config.mjs`, et rien d'autre ne bouge.
 `site.draft` (dans `src/config.ts`) pose `noindex, nofollow` sur toutes les
 pages, et `public/robots.txt` bloque l'exploration. Les deux sont là parce que
 le nom de la Professeure ne doit pas être indexé tant que la page Travaux
-affiche « Titre de la publication ». Le jour de la mise en ligne réelle :
+est vide. Le jour de la mise en ligne réelle :
 passer `draft` à `false` **et** vider `robots.txt`.
 
 ## Vérifications avant de committer

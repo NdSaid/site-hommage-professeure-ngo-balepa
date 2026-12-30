@@ -24,10 +24,6 @@ const photos = Object.entries(files)
     return { filename, image: mod.default, legende: legendes[filename] };
   })
   .sort((a, b) => a.filename.localeCompare(b.filename));
-
-// La maquette montre treize cadres au total ; on complète la grille tant que
-// toutes les photographies réelles n'ont pas été fournies.
-const placeholders = Math.max(0, 13 - photos.length);
 ---
 
 <div class="view">
@@ -67,22 +63,9 @@ const placeholders = Math.max(0, 13 - photos.length);
         </li>
       ))
     }
-    {
-      Array.from({ length: placeholders }).map(() => (
-        <li>
-          <div
-            class="flex items-center justify-center border border-line bg-paper p-4 text-center text-[12px] text-muted"
-            style="aspect-ratio: 3/4;"
-            aria-hidden="true"
-          >
-            src/assets/galerie/
-          </div>
-        </li>
-      ))
-    }
   </ul>
 
-  {photos.length === 0 && <p class="pending mt-8">{d.pending}</p>}
+  {photos.length === 0 && <p class="pending mt-8">{d.empty}</p>}
 </div>
 
 <dialog

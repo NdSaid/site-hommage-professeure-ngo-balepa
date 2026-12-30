@@ -97,8 +97,7 @@ date: 2026-09-01
 Le message.
 ```
 
-Un champ-piège masqué (`site-web`) filtre les robots. Supprimer
-`src/content/messages/exemple.md` avant la mise en ligne.
+Un champ-piège masqué (`site-web`) filtre les robots.
 
 ## Design
 
@@ -160,4 +159,3 @@ brouillon. Le jour où le contenu est complet :
 
 1. `draft: false` dans `src/config.ts`
 2. vider `public/robots.txt`
-3. supprimer `src/content/messages/exemple.md`

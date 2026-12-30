@@ -13,6 +13,12 @@ const d = t(lang).research;
 const fiches = await getCollection("travaux");
 fiches.sort((a, b) => a.data.order - b.data.order);
 
+// La section « Cartes » n'apparaît qu'une fois une image fournie.
+const aDesCartes =
+  Object.keys(
+    import.meta.glob("../../assets/photos/cartes.{jpg,jpeg,png,webp,avif}"),
+  ).length > 0;
+
 const cards = await Promise.all(
   fiches.map(async (fiche) => {
     const { theme, themeEn, reference, referenceEn, summary, summaryEn } =
@@ -78,16 +84,21 @@ const cards = await Promise.all(
     )
   }
 
-  <section
-    class="mt-[clamp(48px,6vw,72px)] grid items-center gap-12"
-    style="grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));"
-  >
-    <div class="reveal">
-      <h2 class="h2">{d.mapsTitle}</h2>
-      <p class="mt-6 text-muted" style="max-width: 44ch;">{d.mapsText}</p>
-      <p class="pending">{d.mapsPending}</p>
-    </div>
+  {
+    aDesCartes && (
+      <section
+        class="mt-[clamp(48px,6vw,72px)] grid items-center gap-12"
+        style="grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));"
+      >
+        <div class="reveal">
+          <h2 class="h2">{d.mapsTitle}</h2>
+          <p class="mt-6 text-muted" style="max-width: 44ch;">
+            {d.mapsText}
+          </p>
+        </div>
 
-    <Frame class="reveal" name="cartes" ratio="16/10" caption={d.mapsCaption} />
-  </section>
+        <Frame class="reveal" name="cartes" ratio="16/10" alt={d.mapsTitle} />
+      </section>
+    )
+  }
 </div>

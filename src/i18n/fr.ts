@@ -36,7 +36,6 @@ export const fr: Dictionary = {
       "de la Faculté des Lettres et Sciences Humaines de 2005 à 2013.",
     ctaPrimary: "Découvrir son parcours",
     ctaSecondary: "Laisser un message",
-    portraitCaption: "Portrait — légende et date à préciser",
     themes: [
       {
         title: "Douala",
@@ -57,7 +56,6 @@ export const fr: Dictionary = {
       "rassemble ses travaux, sa carrière et les hommages de celles et ceux " +
       "qui l'ont connue.",
     schoolLink: "Voir les travaux",
-    schoolCaption: "Photographie — légende à préciser",
   },
   biography: {
     eyebrow: "Biographie · Biography",
@@ -83,22 +81,18 @@ export const fr: Dictionary = {
         "l'industrialisation et le développement.",
     ],
     careerLink: "Voir la chronologie complète",
-    pending: "À compléter : distinctions, texte familial.",
-    caption: "Légende à préciser",
+    photoAlt: "Photographie de la Professeure Ngo Balepa",
   },
   research: {
     eyebrow: "Travaux · Research",
     title: "Publications et recherches",
     intro:
-      "Géographie, industrialisation, développement. Les références ci-dessous " +
-      "sont des emplacements prêts à recevoir la bibliographie exacte.",
+      "Ses recherches portaient sur la géographie, l'industrialisation et le développement.",
     mapsTitle: "Cartes et figures",
     mapsText:
-      "Emplacement pour les cartes issues de ses recherches — zones industrielles, " +
+      "Cartes issues de ses recherches — zones industrielles, " +
       "dynamiques urbaines de Douala, découpages régionaux.",
-    mapsPending: "Envoyez les données et les graphiques seront produits.",
-    mapsCaption: "Carte — légende à préciser",
-    empty: "Aucun travail référencé pour l'instant.",
+    empty: "La bibliographie est en cours d'établissement.",
   },
   career: {
     eyebrow: "Carrière · Career",
@@ -111,15 +105,11 @@ export const fr: Dictionary = {
       education: "Parcours scolaire et académique",
       training: "Formations complémentaires",
     },
-    pending:
-      "À compléter : enseignement et grades universitaires, responsabilités scientifiques, distinctions.",
   },
   gallery: {
     eyebrow: "Galerie · Gallery",
     title: "En images",
-    pending:
-      "Aucune photographie pour l'instant. Déposer les fichiers dans " +
-      "src/assets/galerie/ ; les légendes se renseignent dans src/data/captions.json.",
+    empty: "Aucune photographie publiée pour l'instant.",
     zoom: "Agrandir",
     close: "Fermer",
   },
@@ -145,12 +135,7 @@ export const fr: Dictionary = {
       "L'envoi a échoué. Merci de réessayer dans un instant, ou d'écrire par courriel.",
     disabled: "L'envoi de messages depuis le site n'est pas encore activé.",
     disabledContact: "En attendant, les hommages peuvent être adressés à",
-    disabledNoContact:
-      "En attendant, les hommages peuvent être recueillis par courriel.",
-    disabledPending:
-      "Pour activer le formulaire : renseigner guestbookEndpoint dans src/config.ts.",
-    empty:
-      "Aucun message publié pour l'instant. Les hommages relus se déposent dans src/content/messages/.",
+    empty: "Aucun message publié pour l'instant.",
     honeypot: "Ne pas remplir",
   },
 };

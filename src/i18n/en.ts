@@ -35,7 +35,6 @@ export const en: Dictionary = {
       "of Arts and Humanities from 2005 to 2013.",
     ctaPrimary: "Explore her career",
     ctaSecondary: "Leave a message",
-    portraitCaption: "Portrait — caption and date to be confirmed",
     themes: [
       {
         title: "Douala",
@@ -55,7 +54,6 @@ export const en: Dictionary = {
       "Cohorts of students trained in geography at Douala. This site gathers " +
       "her work, her career, and the tributes of those who knew her.",
     schoolLink: "View her research",
-    schoolCaption: "Photograph — caption to be confirmed",
   },
   biography: {
     eyebrow: "Biography · Biographie",
@@ -80,22 +78,18 @@ export const en: Dictionary = {
       "Her research addressed geography, industrialisation and development.",
     ],
     careerLink: "View the full timeline",
-    pending: "To be completed: distinctions and a family text.",
-    caption: "Caption to be confirmed",
+    photoAlt: "Photograph of Professor Ngo Balepa",
   },
   research: {
     eyebrow: "Research · Travaux",
     title: "Publications and research",
     intro:
-      "Geography, industrialisation, development. The references below are " +
-      "placeholders awaiting the exact bibliography.",
+      "Her research addressed geography, industrialisation and development.",
     mapsTitle: "Maps and figures",
     mapsText:
-      "Space for maps drawn from her research — industrial zones, the urban " +
+      "Maps drawn from her research — industrial zones, the urban " +
       "dynamics of Douala, regional divisions.",
-    mapsPending: "Send the data and the figures will be produced.",
-    mapsCaption: "Map — caption to be confirmed",
-    empty: "No work has been listed yet.",
+    empty: "The bibliography is being compiled.",
   },
   career: {
     eyebrow: "Career · Carrière",
@@ -108,15 +102,11 @@ export const en: Dictionary = {
       education: "Education",
       training: "Further training",
     },
-    pending:
-      "To be completed: teaching posts and academic ranks, scientific responsibilities, distinctions.",
   },
   gallery: {
     eyebrow: "Gallery · Galerie",
     title: "In pictures",
-    pending:
-      "No photographs yet. Place files in src/assets/galerie/; captions are " +
-      "set in src/data/captions.json.",
+    empty: "No photographs published yet.",
     zoom: "Enlarge",
     close: "Close",
   },
@@ -142,11 +132,7 @@ export const en: Dictionary = {
       "Sending failed. Please try again in a moment, or write by email instead.",
     disabled: "Sending messages from the site is not enabled yet.",
     disabledContact: "In the meantime, tributes can be sent to",
-    disabledNoContact: "In the meantime, tributes can be collected by email.",
-    disabledPending:
-      "To enable the form: set guestbookEndpoint in src/config.ts.",
-    empty:
-      "No messages published yet. Reviewed tributes are added to src/content/messages/.",
+    empty: "No messages published yet.",
     honeypot: "Do not fill in",
   },
 };

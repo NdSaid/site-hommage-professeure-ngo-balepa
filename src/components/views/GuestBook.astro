@@ -123,21 +123,19 @@ const champs = [
           </form>
         ) : (
           <div>
-            <p class="mt-0 text-[15px] text-muted">
-              {d.disabled}{" "}
-              {site.contactEmail ? (
+            <p class="my-0 text-[15px] text-muted">
+              {d.disabled}
+              {site.contactEmail && (
                 <>
+                  {" "}
                   {d.disabledContact}{" "}
                   <a href={`mailto:${site.contactEmail}`}>
                     {site.contactEmail}
                   </a>
                   .
                 </>
-              ) : (
-                d.disabledNoContact
               )}
             </p>
-            <p class="pending mb-0">{d.disabledPending}</p>
           </div>
         )
       }
