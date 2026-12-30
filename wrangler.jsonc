@@ -1,0 +1,8 @@
+{
+  // Site statique : Cloudflare sert dist/ tel quel, sans adaptateur Astro.
+  // Sans ce fichier, `wrangler deploy` tente de configurer le projet lui-même
+  // et relance un build qui échoue.
+  "name": "site-hommage-professeure-ngo-balepa",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" },
+}
